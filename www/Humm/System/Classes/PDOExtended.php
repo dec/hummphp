@@ -186,7 +186,7 @@ class PDOExtended extends \PDO
    */
   public function getColumn($sql, $params = array())
   {
-    $result = null;
+    $result = [];
     if ($this->_query($sql, $params)) {
       $result = $this->statement->fetchAll(parent::FETCH_COLUMN);
     }
@@ -222,7 +222,7 @@ class PDOExtended extends \PDO
    */
   public function getResults($sql, $params = array(), $class = '')
   {
-    $result = null;
+    $result = [];
     if ($this->_query($sql, $params, $class)) {
       $result = $this->statement->fetchAll();
     }
@@ -481,9 +481,9 @@ class PDOExtended extends \PDO
    *
    * @link http://www.php.net/manual/en/pdo.exec.php
    * @param string $sql The SQL statement to prepare and execute.
-   * @return int Number of affected rows or zero if not affected.
+   * @return int|false Number of affected rows or zero if not affected.
    */
-  public function exec($sql) : int
+  public function exec($sql) : int|false
   {
     return parent::exec($this->translateSQL($sql));
   }

@@ -565,7 +565,7 @@ class Database extends Unclonable
    * @static
    * @link http://www.php.net/manual/en/pdo.exec.php
    * @param string $sql The SQL statement to prepare and execute.
-   * @return int Number of affected rows or zero if not affected.
+   * @return int|false Number of affected rows or zero if not affected.
    */
   public static function exec($sql)
   {
