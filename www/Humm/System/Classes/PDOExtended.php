@@ -377,10 +377,6 @@ class PDOExtended extends \PDO
       return false;
     }
 
-    if (empty($key_values)) {
-      return false;
-    }
-
     $params = array();
     $sqlKeys = StrUtils::EMPTY_STRING;
 
