@@ -188,10 +188,10 @@ class ViewsHandler extends Unclonable
           $template->pluginViewsScriptsUrl = $plugin->viewsScriptsUrl();
 
           $view_object = new $plugin_class($template);
-        }
 
-        // Do not continue looking for other possible plugins views (?)
-        break;
+          // Do not continue looking for other possible plugins views (?)
+          break;
+        }
       }
     }
 
