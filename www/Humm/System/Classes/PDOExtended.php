@@ -373,6 +373,14 @@ class PDOExtended extends \PDO
    */
   public function delete($table, $keyValues)
   {
+    if (\trim($table) === '') {
+      return false;
+    }
+
+    if (empty($key_values)) {
+      return false;
+    }
+
     $params = array();
     $sqlKeys = StrUtils::EMPTY_STRING;
 
