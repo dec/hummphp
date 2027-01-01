@@ -14,9 +14,9 @@
 /**
  * Define the version of Humm PHP.
  */
-\define('HUMM_VERSION_STRING', '2026.8 (08-02-2026)');
+\define('HUMM_VERSION_STRING', '2027.1 (01-01-2027)');
 
 /**
  * Define the release date of Humm PHP.
  */
-\define('HUMM_VERSION_RELEASE', '08-02-2026');
+\define('HUMM_VERSION_RELEASE', '01-01-2027');
